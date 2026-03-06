@@ -1,0 +1,9 @@
+{
+  "name": "shorten_url",
+  "main": "index.ts",
+  "runtime": "edge",
+  "type": "public",
+  "imports": {
+    "@supabase/functions-js": "jsr:@supabase/functions-js@^2"
+  }
+}
