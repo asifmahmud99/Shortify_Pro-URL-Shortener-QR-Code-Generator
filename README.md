@@ -1,4 +1,9 @@
+
+## 🔗 Live Demo
+Check out the live project here: [https://shortify-pro-url-shortener-qr-code.vercel.app]
+
 Shortify Pro - Premium URL Shortener & QR Code Generator
+
 Shortify Pro is a modern, fast, and secure URL shortener application. In addition to shortening long and complex URLs, it provides the convenience of instant QR code generation and custom link creation.
 
 #Features
